@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=Hey,%20I'm%20Peter%20👋&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Founder&descAlignY=55&descSize=20" width="100%"/>
 
 <a href="https://linkedin.com/in/peteressibu">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Building+AI+that+pushes+boundaries;Full-Stack+Developer+%7C+Founder;Exploring+AI+Agents+%26+their+future;Always+shipping,+always+learning;Ask+me+about+AI-driven+apps+🤖&font=Fira+Code&center=true&width=650&height=50&color=A78BFA&vCenter=true&size=24&pause=1200" alt="Typing SVG" />
+  <img src="./typing-header.svg" alt="Typing animation" width="650" height="50" />
 </a>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="600">
@@ -111,8 +111,6 @@ fun_fact: ⚡ The sea isn't blue — it's just reflecting the sky
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" width="100%"/>
-
-<sub>💡 To activate this, add the <a href="https://github.com/Platane/snk">Platane/snk</a> GitHub Action to your profile repo — it auto-generates from your real contribution graph.</sub>
 
 </div>
 
