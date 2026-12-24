@@ -39,7 +39,6 @@ I'm an AI engineer and founder from Ghana. I build AI products and ship them to 
 
 **Digital Sales Officer (National Service), GCB Bank** · *Jan 2026 – Nov 2026*
 - Onboarded 2,000+ customers to mobile and USSD banking
-- Proposed Ghana Card verification at onboarding to prevent identity fraud; the bank's technical team built it
 
 **AI Engineering Intern, ShaQ Express** · *Mar 2025 – May 2025*
 - Shipped an AI feature that reads product labels and writes descriptions, intended use and restrictions
